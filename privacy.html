@@ -12,11 +12,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — GL Hybrid Engine</title>
-  <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
   <meta name="description" content="Privacy Policy for GL Hybrid Engine. Learn how we collect, use, and protect your data.">
   <link rel="canonical" href="https://glhybridengine.com/privacy">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet" />
@@ -151,6 +151,11 @@
       transition: color 0.2s;
     }
     .back-link:hover { color: var(--ca); }
+    @media (min-width: 901px) and (max-width: 1240px) {
+      #navbar ul.hide-mob { gap: 20px !important; }
+      #navbar .nav-link { font-size: 11px; letter-spacing: 0.1em; }
+      #navbar .btn { padding: 11px 18px !important; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -165,9 +170,10 @@
   <a href="/#programs"     class="mob-link" onclick="closeMob()">Programs</a>
   <a href="/#results"      class="mob-link" onclick="closeMob()">Results</a>
   <a href="/#testimonials" class="mob-link" onclick="closeMob()">Athletes</a>
-  <a href="/#private"      class="mob-link" onclick="closeMob()">Private</a>
+  <a href="/#private"      class="mob-link" onclick="closeMob()">Coaching</a>
+  <a href="/guides"       class="mob-link" onclick="closeMob()">Guides</a>
   <a href="/#faq"          class="mob-link" onclick="closeMob()">FAQ</a>
-  <a href="/#programs" class="btn btn-yellow" style="margin-top:36px;" onclick="closeMob()">Start Today</a>
+  <a href="/#programs" class="btn btn-yellow" style="margin-top:36px;" onclick="closeMob()">Get the Program</a>
 </div>
 
 <!-- ═══ NAV ═══ -->
@@ -191,12 +197,13 @@
     <li><a href="/#programs"     class="nav-link">Programs</a></li>
     <li><a href="/#results"      class="nav-link">Results</a></li>
     <li><a href="/#testimonials" class="nav-link">Athletes</a></li>
-    <li><a href="/#private"      class="nav-link">Private</a></li>
+    <li><a href="/#private"      class="nav-link">Coaching</a></li>
+    <li><a href="/guides"        class="nav-link">Guides</a></li>
     <li><a href="/#faq"          class="nav-link">FAQ</a></li>
   </ul>
 
   <div style="display:flex; align-items:center; gap:14px;">
-    <a href="/#programs" class="btn btn-yellow hide-mob" style="padding:12px 28px;">Start Today</a>
+    <a href="/#programs" class="btn btn-yellow hide-mob" style="padding:12px 28px;">Get the Program</a>
     <button id="menu-btn" class="hide-desk" aria-label="Open menu"
       style="background:none; border:none; cursor:pointer; color:#fff; padding:4px;">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
@@ -215,7 +222,7 @@
 
     <p class="legal-label">Legal</p>
     <h1 class="legal-title">PRIVACY<br/>POLICY</h1>
-    <p class="legal-updated">Last updated: May 2026</p>
+    <p class="legal-updated">Last updated: December 2026</p>
 
     <div class="legal-section">
       <p>GL Hybrid Engine ("we", "us", "our") is operated by Gustavo Lopes, based in Mississauga, Ontario, Canada. This Privacy Policy explains what data we collect, why we collect it, who we share it with, and your rights as a subscriber or visitor.</p>
@@ -240,10 +247,10 @@
       <h2>02. <span>How We Use Your Data</span></h2>
       <p>The data we collect is used exclusively for:</p>
       <ul>
-        <li>Processing and managing your subscription via Stripe</li>
-        <li>Sending you a welcome email and your TrainHeroic invite link after successful payment</li>
-        <li>Responding to private coaching inquiries submitted through the contact form</li>
-        <li>Delivering ongoing subscription-related communications (billing updates, program changes)</li>
+        <li>Processing your purchase or run coaching subscription via Stripe</li>
+        <li>Emailing you the 12-Week HYROX Program PDF, or your TrainingPeaks coaching invite, after successful payment</li>
+        <li>Responding to coaching inquiries submitted through the contact form</li>
+        <li>Sending service communications (delivery, billing updates, coaching changes)</li>
         <li>Understanding how visitors use the site in order to improve it (via Google Analytics)</li>
       </ul>
       <p>We do not sell your data. We do not use it for advertising or share it with data brokers.</p>
@@ -254,9 +261,9 @@
       <p>We use the following third-party services to operate this platform. Each has its own privacy policy:</p>
       <ul>
         <li><strong style="color:rgba(255,255,255,0.8);">Stripe</strong> — handles all payment processing and subscription management. Your card data is stored and processed solely by Stripe under PCI DSS compliance. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">stripe.com/privacy</a></li>
-        <li><strong style="color:rgba(255,255,255,0.8);">TrainHeroic</strong> — delivers your daily workouts via their athlete app. You will create your own account upon receiving the invite. <a href="https://trainheroic.com/privacy" target="_blank" rel="noopener">trainheroic.com/privacy</a></li>
-        <li><strong style="color:rgba(255,255,255,0.8);">Zapier</strong> — automates the welcome email workflow between Stripe and our email system. Data passes through Zapier servers temporarily. <a href="https://zapier.com/privacy" target="_blank" rel="noopener">zapier.com/privacy</a></li>
-        <li><strong style="color:rgba(255,255,255,0.8);">Formspree</strong> — receives private coaching inquiry submissions and forwards them to our email. No account creation required from you. <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a></li>
+        <li><strong style="color:rgba(255,255,255,0.8);">TrainingPeaks</strong> — delivers private run coaching plans through their athlete app. You will create your own account when you receive the invite. <a href="https://www.trainingpeaks.com/privacy-policy/" target="_blank" rel="noopener">trainingpeaks.com/privacy-policy</a></li>
+        <li><strong style="color:rgba(255,255,255,0.8);">Zapier</strong> — automates the delivery email sent after a Stripe payment. Data passes through Zapier servers temporarily. <a href="https://zapier.com/privacy" target="_blank" rel="noopener">zapier.com/privacy</a></li>
+        <li><strong style="color:rgba(255,255,255,0.8);">Formspree</strong> — receives coaching inquiry submissions and forwards them to our email. No account creation required from you. <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">formspree.io/legal/privacy-policy</a></li>
         <li><strong style="color:rgba(255,255,255,0.8);">Google Analytics (GA4)</strong> — collects anonymised usage data (pages visited, session duration, device type) to help us understand and improve the site. Data is processed by Google under their privacy policy. You can opt out via browser extensions. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
         <li><strong style="color:rgba(255,255,255,0.8);">Vercel</strong> — hosts this website. Vercel may log standard server request data (IP address, browser, page requested) for security and performance purposes. <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a></li>
       </ul>
@@ -264,7 +271,7 @@
 
     <div class="legal-section">
       <h2>04. <span>Data Retention</span></h2>
-      <p>We retain your data for as long as your subscription is active and for a reasonable period thereafter for accounting and legal purposes. Inquiry form data is kept until the inquiry is resolved or for a maximum of 12 months.</p>
+      <p>We retain your data for as long as you are a customer and for a reasonable period thereafter for accounting and legal purposes. Inquiry form data is kept until the inquiry is resolved or for a maximum of 12 months.</p>
       <p>Stripe maintains its own retention schedule for payment records, which may exceed this period for regulatory compliance. Google Analytics data is retained for 14 months by default.</p>
     </div>
 
@@ -275,7 +282,7 @@
         <li>Request a copy of the personal data we hold about you</li>
         <li>Request correction of inaccurate data</li>
         <li>Request deletion of your data (subject to legal retention requirements)</li>
-        <li>Cancel your subscription at any time via the Stripe customer portal — subscriptions are month-to-month with no lock-in period</li>
+        <li>Cancel run coaching at any time via the Stripe customer portal — it is month-to-month with no lock-in period</li>
         <li>Opt out of Google Analytics tracking by using a browser opt-out extension</li>
       </ul>
       <p>To exercise any of these rights, email us at <a href="mailto:teamlopestraining@gmail.com">teamlopestraining@gmail.com</a>. We will respond within 14 business days.</p>
