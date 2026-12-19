@@ -476,6 +476,14 @@
       text-decoration: underline; text-underline-offset: 4px; transition: color 0.2s;
     }
     .hero-link:hover, .hero-link:focus-visible { color: var(--ca); }
+    @media (min-width: 901px) and (max-width: 1240px) {
+      #navbar ul.hide-mob { gap: 20px !important; }
+      #navbar .nav-link { font-size: 11px; letter-spacing: 0.1em; }
+      #navbar .btn { padding: 11px 18px !important; white-space: nowrap; }
+    }
+    .split-2 > *, .form-name-grid > * { min-width: 0; }
+    .contact-form input, .contact-form select, .contact-form textarea { width: 100%; min-width: 0; }
+    @media (max-height: 760px) { .hero-scroll { display: none !important; } }
     .prod-card-muted {
       border: 1px solid rgba(255,255,255,0.04);
       opacity: 0.85;
@@ -852,6 +860,7 @@
   <a href="#results"      class="mob-link" onclick="closeMob()">Results</a>
   <a href="#testimonials" class="mob-link" onclick="closeMob()">Athletes</a>
   <a href="#private"      class="mob-link" onclick="closeMob()">Coaching</a>
+  <a href="/guides"       class="mob-link" onclick="closeMob()">Guides</a>
   <a href="#faq"          class="mob-link" onclick="closeMob()">FAQ</a>
   <a href="#programs" class="btn btn-yellow" style="margin-top:36px;" onclick="closeMob()">Get the Program</a>
 </div>
@@ -877,6 +886,7 @@
     <li><a href="#results"      class="nav-link">Results</a></li>
     <li><a href="#testimonials" class="nav-link">Athletes</a></li>
     <li><a href="#private"      class="nav-link">Coaching</a></li>
+    <li><a href="/guides"        class="nav-link">Guides</a></li>
     <li><a href="#faq"          class="nav-link">FAQ</a></li>
   </ul>
 
@@ -960,7 +970,7 @@
     </div>
   </div>
 
-  <div style="position:absolute; bottom:36px; left:50%; transform:translateX(-50%); z-index:3;
+  <div class="hero-scroll" style="position:absolute; bottom:36px; left:50%; transform:translateX(-50%); z-index:3;
     display:flex; flex-direction:column; align-items:center; gap:8px; pointer-events:none;">
     <span style="font-size:10px; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:rgba(255,255,255,0.3);">Scroll</span>
     <div style="width:1px; height:52px; background:linear-gradient(to bottom, rgba(255,229,0,0.65), transparent);
@@ -1677,6 +1687,8 @@
           <li><a href="#athlete"       style="font-size:13px; font-weight:300; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#FFE500'" onmouseout="this.style.color='rgba(255,255,255,0.3)'">About Coach Gustavo Lopes</a></li>
           <li><a href="#results"       style="font-size:13px; font-weight:300; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#FFE500'" onmouseout="this.style.color='rgba(255,255,255,0.3)'">Competition Results</a></li>
           <li><a href="#testimonials"  style="font-size:13px; font-weight:300; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#FFE500'" onmouseout="this.style.color='rgba(255,255,255,0.3)'">Athlete Stories</a></li>
+          <li><a href="/guides"  style="font-size:13px; font-weight:300; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#FFE500'" onmouseout="this.style.color='rgba(255,255,255,0.3)'">HYROX Guides</a></li>
+          <li><a href="/guides/hyrox-open-vs-pro-weights"  style="font-size:13px; font-weight:300; color:rgba(255,255,255,0.3); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='#FFE500'" onmouseout="this.style.color='rgba(255,255,255,0.3)'">Open vs Pro Weights</a></li>
         </ul>
       </div>
 

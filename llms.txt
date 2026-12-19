@@ -14,6 +14,11 @@
 - Starts with a 5-minute all-out Critical Velocity (CV) test; every pace zone (Zones 1 to 5c) is calculated from the athlete's own CV.
 - Plan delivered and updated weekly in TrainingPeaks (syncs with Garmin, Apple Watch, COROS). Direct coach contact through the app.
 
+## Guides
+- [How to train for your first HYROX in 12 weeks](https://glhybridengine.com/guides/first-hyrox-12-week-training-plan)
+- [HYROX Open vs Pro: weights and how to choose](https://glhybridengine.com/guides/hyrox-open-vs-pro-weights)
+- [How to pace your HYROX runs](https://glhybridengine.com/guides/how-to-pace-hyrox-runs)
+
 ## Links
 - [Programs and pricing](https://glhybridengine.com/#programs)
 - [About Coach Gustavo Lopes](https://glhybridengine.com/#athlete)
